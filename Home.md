@@ -21,8 +21,8 @@ Welcome to the `llvm-rv-vext-improvements/llvm-project`  wiki!
   - Patterns
     - [Pattern 1. Memset intrinsic](https://godbolt.org/z/ejYWT68bc)
     - [Pattern 2. GEPs and Stores sequence](https://godbolt.org/z/93Psd1E4s)
-    - [Pattern 3: Ceil intrinsic](https://godbolt.org/z/r1ahbn7xd)
-    - [Pattern 4: Reduce](https://godbolt.org/z/4Y3qcG8qb)
+    - [Pattern 3. Ceil intrinsic](https://godbolt.org/z/r1ahbn7xd)
+    - [Pattern 4. Reduce](https://godbolt.org/z/4Y3qcG8qb)
   - Measuring
     - [XiangShan](https://github.com/OpenXiangShan/XiangShan)
     - [LLVM Exegesis](https://llvm.org/docs/CommandGuide/llvm-exegesis.html)
