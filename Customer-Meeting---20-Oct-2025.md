@@ -36,12 +36,13 @@ Next Week Goals:
   Other member are work on compiler optimiazations (divide patterns)
 
 Tips Arseny:
-  LLVM build tips:
-    - Build llvm with only necessary components (Need to find out which components are necessary)
-    - Also, debug mode might be necessary but it requires more disk space (and may be time to build)
-  First steps to dive in to optimization:
-    - Check OPT pipeline on godbolt
-    - Check passes (optimization phases) that change final assembly
-    - Try to find them in LLVM code and build with "printf" to make sure that we found the right optimization code
-  Find Issues related specified patterns:
-    - Try to google with key words to find issue in llvm repo
+  
+1) LLVM build tips:
+  - Build llvm with only necessary components (Need to find out which components are necessary)
+  - Also, debug mode might be necessary but it requires more disk space (and may be time to build)
+2) First steps to dive in to optimization:
+  - Check OPT pipeline on godbolt
+  - Check passes (optimization phases) that change final assembly
+  - Try to find them in LLVM code and build with "printf" to make sure that we found the right optimization code
+3) Find Issues related specified patterns:
+  - Try to google with key words to find issue in llvm repo
