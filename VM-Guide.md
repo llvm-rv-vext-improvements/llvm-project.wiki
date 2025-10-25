@@ -18,6 +18,18 @@ Host ...
 
 Creating a new user:
 
-```
+```bash
 sudo adduser --disabled-password --ingroup <group> <user>
+```
+
+Adding a public SSH-key:
+
+```bash
+sudo su - <user>
+# Enter the <user> Shell
+mkdir ~/.ssh
+vim ~/.ssh/authorized_keys
+# Paste public SSH-key there and save the file
+chmod 700 /home/username/.ssh
+chmod 600 /home/username/.ssh/authorized_keys
 ```
