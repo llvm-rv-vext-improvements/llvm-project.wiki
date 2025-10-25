@@ -2,7 +2,7 @@
 
 1. Send to an administrator your public SSH-key to login into a VM user. He will grant you an access.
 
-2. Set up `~/.ssh/config` on your PC such that you forward your SSH-agent and do not store secrets on the VM!
+2. Set up `~/.ssh/config` on your PC such that you forward your SSH-agent and do not store secrets on the VM! Alternative is to set a passphrase for a generated SSH-key.
 
 ```
 Host ...
