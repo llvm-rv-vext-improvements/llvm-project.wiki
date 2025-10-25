@@ -14,3 +14,10 @@ Host ...
   IdentityAgent yes
 ```
 
+## Administrator
+
+Creating a new user:
+
+```
+sudo adduser --disabled-password --ingroup <group> <user>
+```
