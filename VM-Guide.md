@@ -30,6 +30,6 @@ sudo su - <user>
 mkdir ~/.ssh
 vim ~/.ssh/authorized_keys
 # Paste public SSH-key there and save the file
-chmod 700 /home/username/.ssh
-chmod 600 /home/username/.ssh/authorized_keys
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
 ```
