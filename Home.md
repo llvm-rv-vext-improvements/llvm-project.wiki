@@ -9,6 +9,7 @@ Welcome to the `llvm-rv-vext-improvements/llvm-project`  wiki!
 
 **Meetings:**
 - Weekly Customer Meeting: `Monday 14:30 – 15:30`.
+- Weekly Mentor Meeting: `Thursday 10:30 - 11:00`.
 
 **Zen:**
 - The only GitHub repository for the project – LLVM fork
