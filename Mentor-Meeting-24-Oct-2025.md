@@ -1,4 +1,4 @@
-# Advices from customer (Valentin)
+# Advices from mentor (Valentin)
 
 1) It is maybe useful to create differential fuzzing to test upgraded llvm (That is performance is not worse than it was before)
 
